@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Tramppa</title>
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand">Admin Panel</div>
+      <nav>
+        <a href="#" data-page="overview" class="active">Visão Geral</a>
+        <a href="#" data-page="data">Base de Dados</a>
+        <a href="#" data-page="cities">Cidades</a>
+        <a href="#" id="logout">Sair</a>
+      </nav>
+    </aside>
+    
+    <main class="main-content">
+      <header class="header">
+        <h1 id="pageTitle">Visão Geral</h1>
+        <div id="actions"></div>
+      </header>
+      
+      <div id="content">
+        <!-- Dynamic Content Loaded via JS -->
+        <p>Carregando...</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="/admin.js"></script>
+</body>
+</html>
